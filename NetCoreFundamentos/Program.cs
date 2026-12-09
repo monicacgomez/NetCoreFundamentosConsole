@@ -6,18 +6,21 @@ Console.WriteLine("Hello, World!");
 // TENEMOS POO
 // TIPOS DE DATO
 Console.WriteLine("Inicio de programa");
-Class01Prueba.MensajePrueba();
-Console.WriteLine("Dame tu nombre:");
-    string nombre = Console.ReadLine();
+Console.WriteLine("Introduzca un día: ");
+Console.WriteLine("Introduzca un mes: ");
+Console.WriteLine("Introduzca un año: ");
+//Class01Prueba.MensajePrueba();
+//Console.WriteLine("Dame tu nombre:");
+//string nombre = Console.ReadLine();
 // podemos llamar a nuestro método en la clase Class01Prueba y pasarle un parámetro
-string respuesta = Class01Prueba.MensajeBienvenida(nombre);
-Console.WriteLine(respuesta);
-Console.WriteLine("Dame número 1: ");
-int num1 = int.Parse(Console.ReadLine());
-Console.WriteLine("Dame número 2: ");
-int num2 = int.Parse(Console.ReadLine());
-int suma = Class01Prueba.SumarNumeros(num1, num2);
-Console.WriteLine("La suma de los números es: " + suma);
+// string respuesta = Class01Prueba.MensajeBienvenida(nombre);
+//Console.WriteLine(respuesta);
+//Console.WriteLine("Dame número 1: ");
+//int num1 = int.Parse(Console.ReadLine());
+//Console.WriteLine("Dame número 2: ");
+//int num2 = int.Parse(Console.ReadLine());
+//int suma = Class01Prueba.SumarNumeros(num1, num2);
+//Console.WriteLine("La suma de los números es: " + suma);
 
 
 int numero = 0;
