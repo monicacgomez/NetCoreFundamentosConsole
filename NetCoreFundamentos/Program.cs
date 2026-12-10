@@ -7,10 +7,15 @@ Persona persona = new Persona();
 persona.Nombre = "Juan";
 persona.Apellidos = "Pérez";
 persona.Edad = 30;
+persona.Genero = TipoGenero.Femenino;
+persona.Pais = Paises.España;
+persona.Genero = (TipoGenero)1;
 
 Console.WriteLine("Nombre: " + persona.Nombre);
 Console.WriteLine("Apellidos: " + persona.Apellidos);
 Console.WriteLine("Edad: " + persona.Edad);
+Console.WriteLine("Género: " + persona.Genero);
+Console.WriteLine("País: " + persona.Pais);
 
 //Class05Colecciones.GenerarColeccionNumeros();
 //Console.ReadLine();
