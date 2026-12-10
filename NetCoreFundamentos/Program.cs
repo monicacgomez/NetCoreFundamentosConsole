@@ -5,10 +5,15 @@ Console.WriteLine("Hello, World!");
 // UNA CLASE ESTA COMPUESTA POR PROPIEDADES Y MÉTODOS
 // TENEMOS POO
 // TIPOS DE DATO
-Console.WriteLine("Inicio de programa");
-Console.WriteLine("Introduzca un día: ");
-Console.WriteLine("Introduzca un mes: ");
-Console.WriteLine("Introduzca un año: ");
+
+Class03ClasesNetCore.ExecClaseDateTime();
+Class03ClasesNetCore.ExecClassChar();
+Class03ClasesNetCore.ExecClassString();
+
+//Console.WriteLine("Inicio de programa");
+//Console.WriteLine("Introduzca un día: ");
+//Console.WriteLine("Introduzca un mes: ");
+//Console.WriteLine("Introduzca un año: ");
 //Class01Prueba.MensajePrueba();
 //Console.WriteLine("Dame tu nombre:");
 //string nombre = Console.ReadLine();
@@ -23,26 +28,26 @@ Console.WriteLine("Introduzca un año: ");
 //Console.WriteLine("La suma de los números es: " + suma);
 
 
-int numero = 0;
-string texto = "Hola miércoles";
+//int numero = 0;
+//string texto = "Hola miércoles";
 // las conversiones son obligatorias
-numero = Convert.ToInt32(texto); // esto va a fallar porque no se puede convertir "Hola miércoles" a num
-texto = numero.ToString(); // esto si funciona porque estamos convirtiendo un número a texto
-float numeroDecimal = 4.5f;
-numero = (int)numeroDecimal;
-if (numero >= 0)
-{
-    Console.WriteLine("Positivo");
-} else if (numero <=0)
-{
-    Console.WriteLine("Negativo");
-}
-else
-{
-    Console.WriteLine("Cero");
-}
-for (int i = 1; i <= 10; i++)
-{
-    Console.WriteLine("Valor de i: " + i);
-}
-Console.WriteLine("Fin de programa");
+//numero = Convert.ToInt32(texto); // esto va a fallar porque no se puede convertir "Hola miércoles" a num
+//texto = numero.ToString(); // esto si funciona porque estamos convirtiendo un número a texto
+//float numeroDecimal = 4.5f;
+//numero = (int)numeroDecimal;
+//if (numero >= 0)
+//{
+//Console.WriteLine("Positivo");
+//} else if (numero <=0)
+//{
+//Console.WriteLine("Negativo");
+//}
+//else
+//{
+//Console.WriteLine("Cero");
+//}
+//for (int i = 1; i <= 10; i++)
+//{
+//    Console.WriteLine("Valor de i: " + i);
+//}
+//Console.WriteLine("Fin de programa");
