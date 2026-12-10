@@ -1,9 +1,19 @@
 ﻿using NetCoreFundamentos;
 using TextCopy;
+using LibreriasNetCore;
 
 Console.WriteLine("Hello, World!");
-Class05Colecciones.GenerarColeccionNumeros();
-Console.ReadLine();
+Persona persona = new Persona();
+persona.Nombre = "Juan";
+persona.Apellidos = "Pérez";
+persona.Edad = 30;
+
+Console.WriteLine("Nombre: " + persona.Nombre);
+Console.WriteLine("Apellidos: " + persona.Apellidos);
+Console.WriteLine("Edad: " + persona.Edad);
+
+//Class05Colecciones.GenerarColeccionNumeros();
+//Console.ReadLine();
 //string texto = Console.ReadLine();
 //string texto = ClipboardService.GetText();
 //string resultado = Class04ReverseString.ReverseString(texto);
