@@ -3,6 +3,7 @@ using TextCopy;
 
 Console.WriteLine("Hello, World!");
 Class05Colecciones.GenerarColeccionNumeros();
+Console.ReadLine();
 //string texto = Console.ReadLine();
 //string texto = ClipboardService.GetText();
 //string resultado = Class04ReverseString.ReverseString(texto);
