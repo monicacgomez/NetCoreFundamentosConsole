@@ -1,14 +1,20 @@
 ﻿using NetCoreFundamentos;
 
 Console.WriteLine("Hello, World!");
+Console.WriteLine("Introduce un texto: ");
+string texto = Console.ReadLine();
+//string resultado = Class04ReverseString.ReverseString(texto);
+//Console.WriteLine(resultado);
+//string resultado = Class04ReverseString.ReverseStringBuilder(texto);
+//Console.WriteLine(resultado);
+
 // TENEMOS TIPOS DE DATOS Y TODO SON CLASES
 // UNA CLASE ESTA COMPUESTA POR PROPIEDADES Y MÉTODOS
 // TENEMOS POO
 // TIPOS DE DATO
-
-Class03ClasesNetCore.ExecClaseDateTime();
-Class03ClasesNetCore.ExecClassChar();
-Class03ClasesNetCore.ExecClassString();
+//Class03ClasesNetCore.ExecClaseDateTime();
+//Class03ClasesNetCore.ExecClassChar();
+//Class03ClasesNetCore.ExecClassString();
 
 //Console.WriteLine("Inicio de programa");
 //Console.WriteLine("Introduzca un día: ");
