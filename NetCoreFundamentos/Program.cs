@@ -1,10 +1,12 @@
 ﻿using NetCoreFundamentos;
+using TextCopy;
 
 Console.WriteLine("Hello, World!");
 Console.WriteLine("Introduce un texto: ");
-string texto = Console.ReadLine();
-//string resultado = Class04ReverseString.ReverseString(texto);
-//Console.WriteLine(resultado);
+//string texto = Console.ReadLine();
+string texto = ClipboardService.GetText();
+string resultado = Class04ReverseString.ReverseString(texto);
+Console.WriteLine(resultado);
 //string resultado = Class04ReverseString.ReverseStringBuilder(texto);
 //Console.WriteLine(resultado);
 
