@@ -13,47 +13,27 @@ namespace NetCoreFundamentos
 {
     internal class Class05Colecciones
     {
-        public void GenerarColeccionNumeros()
+        public static void GenerarColeccionNumeros()
         {
-            // Creación de colección de números
+            Random random = new Random();
             List<int> numeros = new List<int>();
-
-            // Creación del generador aleatorio
-            Random generador = new Random();
-
-            // Número de elementos a generar
-            int cantidad = 10;
-
-            // Generación de números aleatorios
-            for (int i = 0; i < cantidad; i++)
+            for (int i = 1; i <= 5; i++)
             {
-                int numeroAleatorio = generador.Next(1, 101); // Genera un número aleatorio entre 1 y 100
-                numeros.Add(numeroAleatorio);
+                int aleat = random.Next(1, 255);
+                numeros.Add(aleat);
             }
-
-            // Mostrar los números generados
-            Console.WriteLine("Números generados:");
-            foreach (int numero in numeros)
-            {
-                Console.Write(numero);
-            }
-
-            // Calcular la suma, el máximo y el mínimo
+            Console.WriteLine("Colección de números generada:");
             int suma = 0;
-            int maximo = numeros[0];
-            int minimo = numeros[0];
-
+            int maximo = 0;
+            int minimo = 255;
             foreach (int numero in numeros)
             {
+                maximo = Math.Max(maximo, numero);
+                minimo = Math.Min(minimo, numero);
                 suma += numero;
-                if (numero > maximo)
-                    maximo = numero;
-                if (numero < minimo)
-                    minimo = numero;
+                Console.WriteLine(numero);
             }
-
-            // Mostrar los resultados
-            Console.WriteLine("Suma: " + suma);
+            Console.WriteLine("Suma de los números: " + suma);
             Console.WriteLine("Máximo: " + maximo);
             Console.WriteLine("Mínimo: " + minimo);
         }
