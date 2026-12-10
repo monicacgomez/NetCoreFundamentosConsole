@@ -4,20 +4,51 @@ using System.Text;
 
 namespace LibreriasNetCore
 {
-    public enum TipoGenero
-    {
-        Masculino = 0,
-        Femenino = 1,
-        Otro = 2
-    }
+    #region Enumeraciones
 
-    public enum Paises { España, Italia, Portugal, Alemania, Polonia }
+    public enum TipoGenero {Masculino = 0,Femenino = 1,Otro = 2}
+
+    public enum Paises {España, Italia,Portugal,Alemania,Polonia}
+
+    #endregion
 
     public class Persona
     {
-        private TipoGenero _Genero
+        #region Propiedades
+
+        public string Nombre { get; set; }
+
+        public string Apellidos { get; set; }
+
+        private int _Edad;
+
+        public int Edad
         {
-            get { return this._Genero; }
+            get
+            {
+                return _Edad;
+            }
+            set
+            {
+                if (value < 0)
+                {
+                    throw new Exception("La edad no puede ser negativa");
+                }
+                else
+                {
+                    this._Edad = value;
+                }
+            }
+        }
+
+        private TipoGenero _Genero;
+
+        public TipoGenero Genero
+        {
+            get
+            {
+                return _Genero;
+            }
             set
             {
                 if (value != TipoGenero.Masculino
@@ -33,28 +64,15 @@ namespace LibreriasNetCore
             }
         }
 
-        public string Nombre { get; set; }
-        public string Apellidos { get; set; }
-        public TipoGenero Genero { get; set; }
         public Paises Pais { get; set; }
 
-        // Necesitamos una variable del mismo tipo que la propiedad. Dicha variable siempre será privada.
-        private int _Edad;
-        public int Edad
-        {
-            get {
-                return this._Edad;
-            }
-            set {
-                if (value < 0)
-                {
-                    throw new Exception ("La edad no puede ser negativa");
-                }
-                else
-                {
-                    this._Edad = value;
-                }
-            }
-        }
+        #endregion
+
+        #region Metodos
+
+        public string Saludar()
+        {return "Hola soy " + this.Nombre;}
+
+        #endregion
     }
 }

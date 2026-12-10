@@ -10,6 +10,7 @@ persona.Edad = 30;
 persona.Genero = TipoGenero.Femenino;
 persona.Pais = Paises.España;
 persona.Genero = (TipoGenero)1;
+Console.WriteLine(persona.GetNombreCompleto());
 
 Console.WriteLine("Nombre: " + persona.Nombre);
 Console.WriteLine("Apellidos: " + persona.Apellidos);
