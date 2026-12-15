@@ -3,30 +3,47 @@ using TextCopy;
 using LibreriasNetCore;
 
 Console.WriteLine("Hello, World!");
-Persona persona = new Persona();
-persona[0] = "Valor 1";
-persona[1] = "Valor 2";
-persona.Nombre = "Juan";
-persona.Apellidos = "Pérez";
-persona.Edad = 30;
-persona.Genero = TipoGenero.Femenino;
-persona.Pais = Paises.España;
-persona.Genero = (TipoGenero)1;
 
-Console.WriteLine("Nombre: " + persona.Nombre);
-Console.WriteLine("Apellidos: " + persona.Apellidos);
-Console.WriteLine("Edad: " + persona.Edad);
-Console.WriteLine("Género: " + persona.Genero);
-Console.WriteLine("País: " + persona.Pais);
+Empleado empleado = new Empleado();
+empleado.Nombre = "Juan";
+empleado.Apellidos = "Pérez";
+
+Director dire = new Director();
+dire.Nombre = "Pedro";
+dire.Apellidos = "García";
+dire.SalarioMinimo = 1200;
+Console.WriteLine(empleado.GetNombreCompleto());
+Console.WriteLine("Salario empleado: " + empleado.GetSalarioMinimo());
+Console.WriteLine("--------------------------------------------");
+Console.WriteLine(dire.GetNombreCompleto());
+Console.WriteLine("Salario director: " + dire.GetSalarioMinimo());
+
+//empleado.Nombre = "Juan";
+
+//Persona persona = new Persona();
+//persona[0] = "Valor 1";
+//persona[1] = "Valor 2";
+//persona.Nombre = "Juan";
+//persona.Apellidos = "Pérez";
+//persona.Edad = 30;
+//persona.Genero = TipoGenero.Femenino;
+//persona.Pais = Paises.España;
+//persona.Genero = (TipoGenero)1;
+
+//Console.WriteLine("Nombre: " + persona.Nombre);
+//Console.WriteLine("Apellidos: " + persona.Apellidos);
+//Console.WriteLine("Edad: " + persona.Edad);
+//Console.WriteLine("Género: " + persona.Genero);
+//Console.WriteLine("País: " + persona.Pais);
 
 // Debemos crear primero el domicilio
 //persona.Domicilio = new Direccion();
 
-persona.Domicilio.Calle = "Calle Falsa 123";
-persona.Domicilio.Ciudad = "Madrid";
-persona.Domicilio.CodigoPostal = "28080";
-Console.WriteLine("Domicilio: " + persona.Domicilio.Calle
-    + ", " + persona.Domicilio.Ciudad + ", " + persona.Domicilio.CodigoPostal);
+//persona.Domicilio.Calle = "Calle Falsa 123";
+//persona.Domicilio.Ciudad = "Madrid";
+//persona.Domicilio.CodigoPostal = "28080";
+//Console.WriteLine("Domicilio: " + persona.Domicilio.Calle
+//    + ", " + persona.Domicilio.Ciudad + ", " + persona.Domicilio.CodigoPostal);
 
 //Class05Colecciones.GenerarColeccionNumeros();
 //Console.ReadLine();

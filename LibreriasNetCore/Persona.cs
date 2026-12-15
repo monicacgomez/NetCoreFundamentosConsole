@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 
 namespace LibreriasNetCore
 {
@@ -24,21 +25,28 @@ namespace LibreriasNetCore
 
     public class Persona
     {
+        //public Persona(string nombre, string apellidos)
+        //{
+            //this.Nombre = nombre;
+            //this.Apellidos = apellidos;
+            //Debug.WriteLine("Constructor de la clase Persona con parámetros");
+        //}
+
         #region Propiedades
 
         //private string _DescriptionThis;
         //public string this[int index]
         //{
-            //get
-            //{
-              //  return this._DescriptionThis;
-            //}
-            //set
-            //{
-                //Random random = new Random();
-                //int dato = random.Next(1, 100);
-                //this._DescriptionThis = "Descripción " + dato;
-            //}
+        //get
+        //{
+        //  return this._DescriptionThis;
+        //}
+        //set
+        //{
+        //Random random = new Random();
+        //int dato = random.Next(1, 100);
+        //this._DescriptionThis = "Descripción " + dato;
+        //}
         //}
 
         private List<string> _Descripciones;
@@ -56,18 +64,12 @@ namespace LibreriasNetCore
             }
         }
 
-        // Constructor sin parámetros
-        public Persona()
-        {
-            this.Domicilio = new Direccion();
-        }
 
         // Constructor con nombre y apellidos
-        public Persona(string nombre, string apellidos)
+        public Persona()
         {
+            Debug.WriteLine("Constructor de la clase Persona vacío");
             this._Descripciones = new List<string>();
-            this.Nombre = nombre;
-            this.Apellidos = apellidos;
             this.Domicilio = new Direccion();
         }
 
@@ -127,13 +129,19 @@ namespace LibreriasNetCore
 
         #endregion
 
-        #region Métodos
 
+        #region Métodos
         public string Saludar()
         {
             return "Hola soy " + this.Nombre;
         }
 
+        public string GetNombreCompleto()
+        {
+            return this.Nombre + " " + this.Apellidos;
+        }
+
         #endregion
+
     }
 }
