@@ -4,36 +4,62 @@ using LibreriasNetCore;
 
 Console.WriteLine("Hello, World!");
 
-Empleado empleado = new Empleado();
-empleado.Nombre = "Juan";
-empleado.Apellidos = "Pérez";
-
-Director dire = new Director();
-dire.Nombre = "Pedro";
-dire.Apellidos = "García";
-
-Console.WriteLine(empleado.GetNombreCompleto());
-Console.WriteLine("Salario empleado: " + empleado.GetSalarioMinimo());
-Console.WriteLine("--------------------------------------------");
-Console.WriteLine(dire.GetNombreCompleto());
-Console.WriteLine("Salario director: " + dire.GetSalarioMinimo());
-
-Console.WriteLine("Vacaciones empleado: " + empleado.GetDiasVacaciones());
-Console.WriteLine("--------------------------------------------");
-Console.WriteLine(dire.GetNombreCompleto());
-Console.WriteLine("Vacaciones director: " + dire.GetDiasVacaciones());
-
-Console.WriteLine("--------------------------------------------");
-List<Empleado> empleados = new List<Empleado>();
-empleados.Add(new Empleado() { Nombre = "Alba", Apellidos = "Martínez" });
-empleados.Add(new Empleado() { Nombre = "Jose", Apellidos = "González" });
-empleados.Add(new Empleado() { Nombre = "Carmen", Apellidos = "Gómez" });
-empleados.Add(new Director() { Nombre = "Paco", Apellidos = "Bautista" });
-
-foreach (Empleado emp in empleados)
+Console.WriteLine("----------------------------------------");
+Console.WriteLine("TEMPERATURAS DEL AÑO");
+DateTime fecha = new DateTime(2026, 1, 1);
+Console.WriteLine("Mes: " + fecha.ToString("MMMM"));
+fecha = fecha.AddMonths(1);
+Console.WriteLine("Mes: " + fecha.ToString("MMMM"));
+Random random = new Random();
+List<Temperaturas> meses = new List<Temperaturas>();
+for (int i = 1; i <= 12; i++)
 {
-    Console.WriteLine(emp.GetNombreCompleto());
+    Temperaturas mes = new Temperaturas();
+    mes.Nombre = fecha.ToString("MMMM");
+    mes.TemperaturaMaxima = random.Next(20, 40);
+    mes.TemperaturaMinima = random.Next(-10, 20);
+    meses.Add(mes);
+    fecha = fecha.AddMonths(1);
 }
+foreach (Temperaturas mes in meses)
+{
+    Console.WriteLine("Mes: " + mes.Nombre + "Temperatura máxima: " + mes.TemperaturaMaxima
+         + ", Temperatura mínima: " + mes.TemperaturaMinima 
+         + ", Temperatura media: " + mes.GetTemperaturaMedia());
+}
+
+Console.WriteLine("Fin de programa");
+
+//Empleado empleado = new Empleado();
+//empleado.Nombre = "Juan";
+//empleado.Apellidos = "Pérez";
+
+//Director dire = new Director();
+//dire.Nombre = "Pedro";
+//dire.Apellidos = "García";
+
+//Console.WriteLine(empleado.GetNombreCompleto());
+//Console.WriteLine("Salario empleado: " + empleado.GetSalarioMinimo());
+//Console.WriteLine("--------------------------------------------");
+//Console.WriteLine(dire.GetNombreCompleto());
+//Console.WriteLine("Salario director: " + dire.GetSalarioMinimo());
+
+//Console.WriteLine("Vacaciones empleado: " + empleado.GetDiasVacaciones());
+//Console.WriteLine("--------------------------------------------");
+//Console.WriteLine(dire.GetNombreCompleto());
+//Console.WriteLine("Vacaciones director: " + dire.GetDiasVacaciones());
+
+//Console.WriteLine("--------------------------------------------");
+//List<Empleado> empleados = new List<Empleado>();
+//empleados.Add(new Empleado() { Nombre = "Alba", Apellidos = "Martínez" });
+//empleados.Add(new Empleado() { Nombre = "Jose", Apellidos = "González" });
+//empleados.Add(new Empleado() { Nombre = "Carmen", Apellidos = "Gómez" });
+//empleados.Add(new Director() { Nombre = "Paco", Apellidos = "Bautista" });
+
+//foreach (Empleado emp in empleados)
+//{
+    //Console.WriteLine(emp.GetNombreCompleto());
+//}
 
 //empleado.Nombre = "Juan";
 
