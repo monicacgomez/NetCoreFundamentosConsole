@@ -26,6 +26,36 @@ namespace LibreriasNetCore
     {
         #region Propiedades
 
+        //private string _DescriptionThis;
+        //public string this[int index]
+        //{
+            //get
+            //{
+              //  return this._DescriptionThis;
+            //}
+            //set
+            //{
+                //Random random = new Random();
+                //int dato = random.Next(1, 100);
+                //this._DescriptionThis = "Descripción " + dato;
+            //}
+        //}
+
+        private List<string> _Descripciones;
+        public string this[int index]
+        {
+            get
+            {
+                return this._Descripciones[index];
+            }
+            set
+            {
+                Random random = new Random();
+                int dato = random.Next(1, 100);
+                this._Descripciones.Add("Descripción + " + dato);
+            }
+        }
+
         // Constructor sin parámetros
         public Persona()
         {
@@ -35,6 +65,7 @@ namespace LibreriasNetCore
         // Constructor con nombre y apellidos
         public Persona(string nombre, string apellidos)
         {
+            this._Descripciones = new List<string>();
             this.Nombre = nombre;
             this.Apellidos = apellidos;
             this.Domicilio = new Direccion();

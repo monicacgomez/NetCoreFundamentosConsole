@@ -4,6 +4,8 @@ using LibreriasNetCore;
 
 Console.WriteLine("Hello, World!");
 Persona persona = new Persona();
+persona[0] = "Valor 1";
+persona[1] = "Valor 2";
 persona.Nombre = "Juan";
 persona.Apellidos = "Pérez";
 persona.Edad = 30;
