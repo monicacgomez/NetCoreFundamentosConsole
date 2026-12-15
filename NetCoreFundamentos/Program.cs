@@ -11,12 +11,29 @@ empleado.Apellidos = "Pérez";
 Director dire = new Director();
 dire.Nombre = "Pedro";
 dire.Apellidos = "García";
-dire.SalarioMinimo = 1200;
+
 Console.WriteLine(empleado.GetNombreCompleto());
 Console.WriteLine("Salario empleado: " + empleado.GetSalarioMinimo());
 Console.WriteLine("--------------------------------------------");
 Console.WriteLine(dire.GetNombreCompleto());
 Console.WriteLine("Salario director: " + dire.GetSalarioMinimo());
+
+Console.WriteLine("Vacaciones empleado: " + empleado.GetDiasVacaciones());
+Console.WriteLine("--------------------------------------------");
+Console.WriteLine(dire.GetNombreCompleto());
+Console.WriteLine("Vacaciones director: " + dire.GetDiasVacaciones());
+
+Console.WriteLine("--------------------------------------------");
+List<Empleado> empleados = new List<Empleado>();
+empleados.Add(new Empleado() { Nombre = "Alba", Apellidos = "Martínez" });
+empleados.Add(new Empleado() { Nombre = "Jose", Apellidos = "González" });
+empleados.Add(new Empleado() { Nombre = "Carmen", Apellidos = "Gómez" });
+empleados.Add(new Director() { Nombre = "Paco", Apellidos = "Bautista" });
+
+foreach (Empleado emp in empleados)
+{
+    Console.WriteLine(emp.GetNombreCompleto());
+}
 
 //empleado.Nombre = "Juan";
 
