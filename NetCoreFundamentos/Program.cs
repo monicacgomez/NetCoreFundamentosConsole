@@ -10,13 +10,21 @@ persona.Edad = 30;
 persona.Genero = TipoGenero.Femenino;
 persona.Pais = Paises.España;
 persona.Genero = (TipoGenero)1;
-Console.WriteLine(persona.GetNombreCompleto());
 
 Console.WriteLine("Nombre: " + persona.Nombre);
 Console.WriteLine("Apellidos: " + persona.Apellidos);
 Console.WriteLine("Edad: " + persona.Edad);
 Console.WriteLine("Género: " + persona.Genero);
 Console.WriteLine("País: " + persona.Pais);
+
+// Debemos crear primero el domicilio
+//persona.Domicilio = new Direccion();
+
+persona.Domicilio.Calle = "Calle Falsa 123";
+persona.Domicilio.Ciudad = "Madrid";
+persona.Domicilio.CodigoPostal = "28080";
+Console.WriteLine("Domicilio: " + persona.Domicilio.Calle
+    + ", " + persona.Domicilio.Ciudad + ", " + persona.Domicilio.CodigoPostal);
 
 //Class05Colecciones.GenerarColeccionNumeros();
 //Console.ReadLine();

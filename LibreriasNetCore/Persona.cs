@@ -1,20 +1,48 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace LibreriasNetCore
 {
     #region Enumeraciones
 
-    public enum TipoGenero {Masculino = 0,Femenino = 1,Otro = 2}
+    public enum TipoGenero
+    {
+        Masculino = 0,
+        Femenino = 1,
+        Otro = 2
+    }
 
-    public enum Paises {España, Italia,Portugal,Alemania,Polonia}
+    public enum Paises
+    {
+        España,
+        Italia,
+        Portugal,
+        Alemania,
+        Polonia
+    }
 
     #endregion
 
     public class Persona
     {
         #region Propiedades
+
+        // Constructor sin parámetros
+        public Persona()
+        {
+            this.Domicilio = new Direccion();
+        }
+
+        // Constructor con nombre y apellidos
+        public Persona(string nombre, string apellidos)
+        {
+            this.Nombre = nombre;
+            this.Apellidos = apellidos;
+            this.Domicilio = new Direccion();
+        }
+
+        public Direccion Domicilio { get; set; }
+
+        public Direccion DomicilioVacaciones { get; set; }
 
         public string Nombre { get; set; }
 
@@ -26,7 +54,7 @@ namespace LibreriasNetCore
         {
             get
             {
-                return _Edad;
+                return this._Edad;
             }
             set
             {
@@ -47,7 +75,7 @@ namespace LibreriasNetCore
         {
             get
             {
-                return _Genero;
+                return this._Genero;
             }
             set
             {
@@ -68,10 +96,12 @@ namespace LibreriasNetCore
 
         #endregion
 
-        #region Metodos
+        #region Métodos
 
         public string Saludar()
-        {return "Hola soy " + this.Nombre;}
+        {
+            return "Hola soy " + this.Nombre;
+        }
 
         #endregion
     }
